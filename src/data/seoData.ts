@@ -27,18 +27,22 @@ export interface FaqItem {
   category: string;
 }
 
+const BASE_PATH = import.meta.env.BASE_URL.replace(/\/+$/, '');
+const withBasePath = (path: string) =>
+  path === '/' ? `${BASE_PATH}/` : `${BASE_PATH}${path}`;
+
 export const PAGE_PATHS: Record<PageId, string> = {
-  home: '/',
-  'track-record': '/track-record',
-  facilities: '/facilities',
-  about: '/about',
-  contact: '/contact',
+  home: withBasePath('/'),
+  'track-record': withBasePath('/track-record'),
+  facilities: withBasePath('/facilities'),
+  about: withBasePath('/about'),
+  contact: withBasePath('/contact'),
 };
 
 export const ROUTE_SEO: Record<PageId, RouteSeoConfig> = {
   home: {
     id: 'home',
-    path: '/',
+    path: PAGE_PATHS.home,
     breadcrumbLabel: 'خانه',
     title: 'امیر پرتو سازگار | تأمین مواد غذایی و لجستیک سرد اهواز',
     description:
@@ -58,7 +62,7 @@ export const ROUTE_SEO: Record<PageId, RouteSeoConfig> = {
   },
   'track-record': {
     id: 'track-record',
-    path: '/track-record',
+    path: PAGE_PATHS['track-record'],
     breadcrumbLabel: 'سوابق اجرایی',
     title: 'سوابق اجرایی و قراردادها | امیر پرتو سازگار اهواز',
     description:
@@ -75,7 +79,7 @@ export const ROUTE_SEO: Record<PageId, RouteSeoConfig> = {
   },
   facilities: {
     id: 'facilities',
-    path: '/facilities',
+    path: PAGE_PATHS.facilities,
     breadcrumbLabel: 'امکانات و ناوگان',
     title: 'کارگاه سورتینگ پلاک ۸۰ و ناوگان یخچالی | امیر پرتو سازگار',
     description:
@@ -93,7 +97,7 @@ export const ROUTE_SEO: Record<PageId, RouteSeoConfig> = {
   },
   about: {
     id: 'about',
-    path: '/about',
+    path: PAGE_PATHS.about,
     breadcrumbLabel: 'درباره و ثبت',
     title: 'مشخصات ثبتی و هیئت‌مدیره | شرکت امیر پرتو سازگار اهواز',
     description:
@@ -110,7 +114,7 @@ export const ROUTE_SEO: Record<PageId, RouteSeoConfig> = {
   },
   contact: {
     id: 'contact',
-    path: '/contact',
+    path: PAGE_PATHS.contact,
     breadcrumbLabel: 'تماس با ما',
     title: 'تماس مستقیم و آدرس اهواز | امیر پرتو سازگار (091200759)',
     description:
@@ -173,10 +177,11 @@ export const SEO_FAQS: FaqItem[] = [
 ];
 
 export function buildStructuredDataGraph(page: PageId, origin: string) {
-  const baseUrl = origin.replace(/\/$/, '');
+  const originRoot = origin.replace(/\/$/, '');
+  const baseUrl = `${originRoot}${BASE_PATH}`;
   const route = ROUTE_SEO[page];
-  const currentUrl = `${baseUrl}${route.path}`;
-  const ogImageUrl = `${baseUrl}${route.ogImage}`;
+  const currentUrl = `${originRoot}${route.path}`;
+  const ogImageUrl = `${originRoot}${route.ogImage}`;
 
   const graph: Record<string, unknown>[] = [
     {
@@ -191,9 +196,9 @@ export function buildStructuredDataGraph(page: PageId, origin: string) {
       url: baseUrl,
       logo: `${baseUrl}/favicon.svg`,
       image: [
-        `${baseUrl}${MEDIA_ASSETS.heroCompleteSupply}`,
-        `${baseUrl}${MEDIA_ASSETS.workshopSortingHygiene}`,
-        `${baseUrl}${MEDIA_ASSETS.desertRigSupply}`,
+        `${originRoot}${MEDIA_ASSETS.heroCompleteSupply}`,
+        `${originRoot}${MEDIA_ASSETS.workshopSortingHygiene}`,
+        `${originRoot}${MEDIA_ASSETS.desertRigSupply}`,
       ],
       telephone: COMPANY_LEGAL.directPhone,
       taxID: COMPANY_LEGAL.economicCodeLatin,

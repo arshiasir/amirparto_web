@@ -70,25 +70,28 @@ export interface EmployerStory {
   cadenceNote: string;
 }
 
+const assetUrl = (path: string) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const MEDIA_ASSETS = {
-  heroCompleteSupply: '/src/assets/images/hero_complete_supply_1795773589278.jpg',
-  desertRigSupply: '/src/assets/images/desert_rig_supply_1795772225292.jpg',
-  heroColdLogistics: '/src/assets/images/hero_cold_logistics_1795772222972.jpg',
-  dawnMarketProduce: '/src/assets/images/dawn_market_produce_1795772224506.jpg',
-  workshopSortingHygiene: '/src/assets/images/workshop_sorting_hygiene_1795772223078.jpg',
-  kitchenCateringPrep: '/src/assets/images/kitchen_catering_prep_1795772226874.jpg',
-  clientHypermarketRetail: '/src/assets/images/client_hypermarket_retail_1795773368116.jpg',
-  clientOilDrillingCamp: '/src/assets/images/client_oil_drilling_camp_1795773370723.jpg',
-  clientInstitutionalKitchen: '/src/assets/images/client_institutional_kitchen_1795773370254.jpg',
-  clientSouthwestLogistics: '/src/assets/images/client_southwest_logistics_1795773371628.jpg',
+  heroCompleteSupply: assetUrl('/src/assets/images/hero_complete_supply_1795773589278.jpg'),
+  desertRigSupply: assetUrl('/src/assets/images/desert_rig_supply_1795772225292.jpg'),
+  heroColdLogistics: assetUrl('/src/assets/images/hero_cold_logistics_1795772222972.jpg'),
+  dawnMarketProduce: assetUrl('/src/assets/images/dawn_market_produce_1795772224506.jpg'),
+  workshopSortingHygiene: assetUrl('/src/assets/images/workshop_sorting_hygiene_1795772223078.jpg'),
+  kitchenCateringPrep: assetUrl('/src/assets/images/kitchen_catering_prep_1795772226874.jpg'),
+  clientHypermarketRetail: assetUrl('/src/assets/images/client_hypermarket_retail_1795773368116.jpg'),
+  clientOilDrillingCamp: assetUrl('/src/assets/images/client_oil_drilling_camp_1795773370723.jpg'),
+  clientInstitutionalKitchen: assetUrl('/src/assets/images/client_institutional_kitchen_1795773370254.jpg'),
+  clientSouthwestLogistics: assetUrl('/src/assets/images/client_southwest_logistics_1795773371628.jpg'),
 } as const;
 
 export const MOBILE_MEDIA_ASSETS = {
-  heroSupply: '/src/assets/images/mobile_hero_supply_1795776246465.jpg',
-  sortingHub: '/src/assets/images/mobile_sorting_hub_1795776247216.jpg',
-  oilRigCold: '/src/assets/images/mobile_oil_rig_cold_1795776248601.jpg',
-  cateringCrew: '/src/assets/images/mobile_catering_crew_1795776247873.jpg',
-  contactHub: '/src/assets/images/mobile_contact_hub_1795776250552.jpg',
+  heroSupply: assetUrl('/src/assets/images/mobile_hero_supply_1795776246465.jpg'),
+  sortingHub: assetUrl('/src/assets/images/mobile_sorting_hub_1795776247216.jpg'),
+  oilRigCold: assetUrl('/src/assets/images/mobile_oil_rig_cold_1795776248601.jpg'),
+  cateringCrew: assetUrl('/src/assets/images/mobile_catering_crew_1795776247873.jpg'),
+  contactHub: assetUrl('/src/assets/images/mobile_contact_hub_1795776250552.jpg'),
 } as const;
 
 export const EMPLOYER_STORIES: EmployerStory[] = [

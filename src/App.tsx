@@ -34,10 +34,11 @@ function resolvePageFromLocation(): PageId {
     return hash;
   }
 
-  // 2. Support clean SEO paths (e.g., /track-record, /facilities, /about, /contact)
-  const cleanPath = window.location.pathname.replace(/\/+$/, '') || '/';
+  // 2. Support clean SEO paths (e.g., /track-record or /amirparto_web/track-record)
+  const normalize = (p: string) => p.replace(/\/+$/, '') || '/';
+  const cleanPath = normalize(window.location.pathname);
   const matchedEntry = (Object.entries(PAGE_PATHS) as [PageId, string][]).find(
-    ([, path]) => path === cleanPath
+    ([, path]) => normalize(path) === cleanPath
   );
   return matchedEntry ? matchedEntry[0] : 'home';
 }
