@@ -4,76 +4,76 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
   <url>
-    <loc>/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://amirparto.ir/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>/src/assets/images/hero_complete_supply_1795773589278.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/hero_complete_supply_1795773589278.jpg</image:loc>
       <image:title>هاب تدارکات مواد غذایی و لجستیک سرد امیر پرتو سازگار اهواز</image:title>
       <image:caption>مرکز تأمین مستقیم مواد غذایی، سورتینگ بهداشتی و ناوگان یخچالی ملکی در اهواز و خوزستان</image:caption>
     </image:image>
     <image:image>
-      <image:loc>/src/assets/images/mobile_hero_supply_1795776246465.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/mobile_hero_supply_1795776246465.jpg</image:loc>
       <image:title>تأمین مواد غذایی و ارسال یخچالی در اهواز</image:title>
       <image:caption>بارگیری سحرگاهی اقلام تازه و خواربار اساسی با خودروی یخچالی ملکی در اهواز</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>/track-record</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://amirparto.ir/track-record</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>/src/assets/images/desert_rig_supply_1795772225292.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/desert_rig_supply_1795772225292.jpg</image:loc>
       <image:title>تأمین دکل‌های حفاری نفت و کمپ‌های عملیاتی خوزستان</image:title>
       <image:caption>پشتیبانی زنجیره سرد دکل‌های ۲۰۱ تا ۲۰۸، شرکت نفت کیش، کریت کمپ و مناقصات ستاد</image:caption>
     </image:image>
     <image:image>
-      <image:loc>/src/assets/images/mobile_oil_rig_cold_1795776248601.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/mobile_oil_rig_cold_1795776248601.jpg</image:loc>
       <image:title>کامیونت ۵ تن ایسوزو یخچالی در مسیر دکل‌های نفتی جنوب</image:title>
       <image:caption>حمل یخچالی گوشت، مرغ گرم و تره‌بار در مسیرهای بیابانی خوزستان</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>/facilities</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://amirparto.ir/facilities</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>/src/assets/images/workshop_sorting_hygiene_1795772223078.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/workshop_sorting_hygiene_1795772223078.jpg</image:loc>
       <image:title>کارگاه سورتینگ و بسته‌بندی بهداشتی پلاک ۸۰ خیابان نجم‌السادات اهواز</image:title>
       <image:caption>خط شستشو، دستچین، وکیوم و لیبل کنترل کیفیت میوه و تره‌بار در اهواز</image:caption>
     </image:image>
     <image:image>
-      <image:loc>/src/assets/images/mobile_sorting_hub_1795776247216.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/mobile_sorting_hub_1795776247216.jpg</image:loc>
       <image:title>بسته‌بندی بهداشتی و وکیوم تره‌بار در کارگاه پلاک ۸۰ اهواز</image:title>
       <image:caption>پرسنل با لباس فرم بهداشتی در خط سورتینگ و بسته‌بندی امیر پرتو سازگار</image:caption>
     </image:image>
     <image:image>
-      <image:loc>/src/assets/images/mobile_catering_crew_1795776247873.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/mobile_catering_crew_1795776247873.jpg</image:loc>
       <image:title>کادر آشپزی و کترینگ صنعتی کمپ‌های نفتی خوزستان</image:title>
       <image:caption>تأمین سرآشپز، آشپز، کباب‌پز و خدمه سالن برای دکل‌ها و پروژه‌های خوزستان</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>/about</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://amirparto.ir/about</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>/src/assets/images/dawn_market_produce_1795772224506.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/dawn_market_produce_1795772224506.jpg</image:loc>
       <image:title>خرید مستقیم سحرگاهی مواد غذایی توسط مدیریت امیر پرتو سازگار</image:title>
       <image:caption>شرکت خدماتی بازرگانی امیر پرتو سازگار (سهامی خاص) — شماره ثبت ۵۷۳۵۶ اهواز</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>/contact</loc>
-    <lastmod>2026-11-27</lastmod>
+    <loc>https://amirparto.ir/contact</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>/src/assets/images/mobile_contact_hub_1795776250552.jpg</image:loc>
+      <image:loc>https://amirparto.ir/src/assets/images/mobile_contact_hub_1795776250552.jpg</image:loc>
       <image:title>دفتر مرکزی و انبار پلاک ۸۱ خیابان نجم‌السادات اهواز</image:title>
       <image:caption>تماس مستقیم 09120700759 و نشانی روبه‌روی نمایشگاه بین‌المللی اهواز</image:caption>
     </image:image>

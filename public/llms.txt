@@ -39,8 +39,9 @@
 Ahvaz, Dezful, Shiban, Ramhormoz, Bandar-e Mahshahr, oil drilling rigs (201, 206, 207, 208), Cret Camp, and southwestern Iran operational sites.
 
 ## Key Website Pages
-- Home: /
-- Documented Track Record (21 projects): /track-record
-- Facilities, Plaque 80 Workshop & Cold Fleet: /facilities
-- Governance & Legal Registration: /about
-- Direct Contact & Ahvaz Address (09120700759): /contact
+- Website: https://amirparto.ir/
+- Home: https://amirparto.ir/
+- Documented Track Record (21 projects): https://amirparto.ir/track-record
+- Facilities, Plaque 80 Workshop & Cold Fleet: https://amirparto.ir/facilities
+- Governance & Legal Registration: https://amirparto.ir/about
+- Direct Contact & Ahvaz Address (09120700759): https://amirparto.ir/contact

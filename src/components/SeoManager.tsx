@@ -90,7 +90,7 @@ export function SeoManager({ currentPage }: SeoManagerProps) {
       'meta[property="og:updated_time"]',
       'property',
       'og:updated_time',
-      '2026-11-27T00:00:00+03:30'
+      '2026-12-04T00:00:00+03:30'
     );
 
     // 5. Twitter / X social metadata
