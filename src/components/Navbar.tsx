@@ -3,6 +3,7 @@ import { Menu, PhoneCall, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { COMPANY_LEGAL, PageId } from '../data/companyData';
 import { PAGE_PATHS } from '../data/seoData';
+import { BrandLogo } from './BrandLogo';
 import { EASE_OUT_EXPO } from './MotionPrimitives';
 
 interface NavbarProps {
@@ -52,19 +53,20 @@ export function Navbar({
       }`}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:gap-8 sm:px-6 sm:py-3.5">
-        {/* Zone 1: Single text element wordmark as crawlable anchor */}
+        {/* Zone 1: Official brand logo + wordmark as crawlable anchor */}
         <motion.a
           href={PAGE_PATHS.home}
           whileTap={{ scale: 0.97 }}
           onClick={(e) => handleLinkClick(e, 'home')}
           aria-current={currentPage === 'home' ? 'page' : undefined}
-          className={`text-base font-black tracking-tight transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F59E0B] whitespace-nowrap shrink-0 sm:text-lg ${
+          className={`inline-flex items-center gap-2.5 text-base font-black tracking-tight transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F59E0B] whitespace-nowrap shrink-0 sm:text-lg ${
             overDarkHero
               ? 'text-white hover:text-[#F59E0B]'
               : 'text-[#0A2540] hover:text-[#0A2540]/75 dark:text-white dark:hover:text-[#F59E0B]'
           }`}
         >
-          {COMPANY_LEGAL.shortName}
+          <BrandLogo size="sm" />
+          <span>{COMPANY_LEGAL.shortName}</span>
         </motion.a>
 
         {/* Zone 2: 4 clean single-line crawlable anchor links with spring layoutId underline */}

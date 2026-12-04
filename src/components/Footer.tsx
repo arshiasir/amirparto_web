@@ -2,6 +2,7 @@ import React from 'react';
 import { Moon, PhoneCall, Sun } from 'lucide-react';
 import { COMPANY_LEGAL, PageId } from '../data/companyData';
 import { PAGE_PATHS } from '../data/seoData';
+import { BrandLogo } from './BrandLogo';
 
 interface FooterProps {
   onNavigate: (page: PageId) => void;
@@ -28,9 +29,12 @@ export function Footer({ onNavigate, isDark, onToggleTheme }: FooterProps) {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="text-lg font-black leading-snug text-white">
-              {COMPANY_LEGAL.fullName}
-            </p>
+            <div className="flex items-center gap-3">
+              <BrandLogo size="lg" />
+              <p className="text-lg font-black leading-snug text-white">
+                {COMPANY_LEGAL.fullName}
+              </p>
+            </div>
             <p className="mt-3 max-w-md text-[15px] leading-8 text-slate-300 sm:text-sm sm:leading-7 sm:text-slate-400">
               {COMPANY_LEGAL.slogan}. تأمین مستقیم مواد غذایی، سورتینگ بهداشتی پلاک ۸۰،
               لجستیک سرد با ناوگان یخچالی ملکی و تأمین نیروی انسانی برای سفارش‌های خرد

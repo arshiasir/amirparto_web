@@ -11,6 +11,7 @@ import {
 import { motion } from 'motion/react';
 import { COMPANY_LEGAL, PageId } from '../../data/companyData';
 import { PAGE_PATHS } from '../../data/seoData';
+import { BrandLogo } from '../BrandLogo';
 
 interface MobileAppShellProps {
   currentPage: PageId;
@@ -51,9 +52,10 @@ export function MobileAppShell({
         <a
           href={PAGE_PATHS.home}
           onClick={(e) => handleTabClick(e, 'home')}
-          className="text-[13px] font-black tracking-tight text-white whitespace-nowrap shrink-0"
+          className="inline-flex items-center gap-2 text-[13px] font-black tracking-tight text-white whitespace-nowrap shrink-0"
         >
-          {COMPANY_LEGAL.shortName}
+          <BrandLogo size="xs" />
+          <span>{COMPANY_LEGAL.shortName}</span>
         </a>
 
         <div className="flex items-center gap-1.5 shrink-0">

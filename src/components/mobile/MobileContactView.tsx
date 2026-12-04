@@ -75,7 +75,7 @@ export function MobileContactView({ onNavigate }: MobileContactViewProps) {
 
   return (
     <div className="space-y-8 pb-4">
-      {/* 1. 3:4 PORTRAIT HERO + HEROIC DIRECT CALL CARD (091200759) */}
+      {/* 1. 3:4 PORTRAIT HERO + HEROIC DIRECT CALL CARD (09120700759) */}
       <section className="relative overflow-hidden bg-[#070B14] px-4 pb-6 pt-5 text-white">
         <div className="absolute inset-0">
           <SafeImage

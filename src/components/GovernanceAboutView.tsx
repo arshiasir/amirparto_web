@@ -16,6 +16,7 @@ import {
   StaggerContainer,
   StaggerItem,
 } from './MotionPrimitives';
+import { BrandLogo } from './BrandLogo';
 import { PageBreadcrumb } from './PageBreadcrumb';
 import { SafeImage } from './SafeImage';
 
@@ -198,13 +199,16 @@ export function GovernanceAboutView({ onNavigate }: GovernanceAboutViewProps) {
           <SpotlightCard className="rounded-2xl bg-[#070B14] p-5 text-white sm:rounded-3xl sm:p-10">
             <div className="relative z-10">
               <div className="flex flex-col gap-3 border-b border-white/15 pb-5 sm:flex-row sm:items-end sm:justify-between sm:pb-6">
-                <div>
-                  <p className="text-xs font-semibold text-emerald-400">
-                    قابل استعلام در روزنامه رسمی و سامانه مودیان
-                  </p>
-                  <h2 className="mt-1.5 text-2xl font-black text-white">
-                    شناسنامه ثبتی و مالیاتی شرکت
-                  </h2>
+                <div className="flex items-center gap-3.5">
+                  <BrandLogo size="lg" />
+                  <div>
+                    <p className="text-xs font-semibold text-emerald-400">
+                      قابل استعلام در روزنامه رسمی و سامانه مودیان
+                    </p>
+                    <h2 className="mt-1.5 text-2xl font-black text-white">
+                      شناسنامه ثبتی و مالیاتی شرکت
+                    </h2>
+                  </div>
                 </div>
                 <p className="text-xs text-slate-400">
                   برای کپی مستقیم اطلاعات فاکتور رسمی روی هر ردیف کلیک کنید

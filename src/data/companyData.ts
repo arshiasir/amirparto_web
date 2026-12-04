@@ -73,6 +73,9 @@ export interface EmployerStory {
 const assetUrl = (path: string) =>
   `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
+export const BRAND_LOGO_URL = assetUrl('/logo.png');
+export const BRAND_ICON_URL = assetUrl('/favicon-512x512.png');
+
 export const MEDIA_ASSETS = {
   heroCompleteSupply: assetUrl('/src/assets/images/hero_complete_supply_1795773589278.jpg'),
   desertRigSupply: assetUrl('/src/assets/images/desert_rig_supply_1795772225292.jpg'),
@@ -194,8 +197,8 @@ export const COMPANY_LEGAL = {
     'انتقال و استقرار رسمی دفتر مرکزی در قطب لجستیکی خیابان نجم‌السادات اهواز (پلاک‌های ۸۰ و ۸۱)',
   hqAddress: 'اهواز، روبه‌روی نمایشگاه بین‌المللی، خیابان نجم‌السادات، پلاک ۸۱',
   workshopAddress: 'اهواز، روبه‌روی نمایشگاه بین‌المللی، خیابان نجم‌السادات، پلاک ۸۰',
-  directPhone: '091200759',
-  directPhonePersian: '۰۹۱۲۰۰۷۵۹',
+  directPhone: '09120700759',
+  directPhonePersian: '۰۹۱۲۰۷۰۰۷۵۹',
   slogan: 'زنجیره مطمئن تأمین؛ از مزرعه تا دکل‌های عملیاتی خوزستان',
 };
 

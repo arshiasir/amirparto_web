@@ -7,6 +7,7 @@ import {
   PageId,
 } from '../../data/companyData';
 import { PAGE_PATHS } from '../../data/seoData';
+import { BrandLogo } from '../BrandLogo';
 import { PageBreadcrumb } from '../PageBreadcrumb';
 import { SafeImage } from '../SafeImage';
 
@@ -163,12 +164,17 @@ export function MobileAboutView({ onNavigate }: MobileAboutViewProps) {
       {/* Official Registration Sheet with 1-Tap Copy */}
       <section className="px-4">
         <div className="rounded-3xl bg-[#070B14] p-5 text-white">
-          <p className="text-xs font-semibold text-emerald-400">
-            قابل استعلام در روزنامه رسمی و سامانه مودیان
-          </p>
-          <h2 className="mt-1.5 text-xl font-black text-white">
-            شناسنامه ثبتی و مالیاتی شرکت
-          </h2>
+          <div className="flex items-center gap-3">
+            <BrandLogo size="md" />
+            <div>
+              <p className="text-xs font-semibold text-emerald-400">
+                قابل استعلام در روزنامه رسمی و سامانه مودیان
+              </p>
+              <h2 className="mt-1 text-xl font-black text-white">
+                شناسنامه ثبتی و مالیاتی شرکت
+              </h2>
+            </div>
+          </div>
           <p className="mt-1.5 text-xs text-slate-400">
             برای کپی مستقیم اطلاعات فاکتور رسمی روی دکمه کپی هر ردیف بزنید.
           </p>
